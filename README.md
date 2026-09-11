@@ -2,6 +2,8 @@
 
 **A personal AI operating system providing a persistent, multimodal, voice-first interface between a user and their digital and physical environment.**
 
+> Spec / design repo. Related shipping tools: [nummode](https://github.com/byte4day/nummode), [PxForge](https://github.com/byte4day/PxForge), [AI-Usage-Extension](https://github.com/byte4day/AI-Usage-Extension).
+
 ---
 
 ## Status Legend
