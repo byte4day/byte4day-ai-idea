@@ -592,6 +592,18 @@ Target model: containerized services behind the API gateway, deployed via CI/CD 
 
 Test results are reported with coverage and known gaps — passing tests are not represented as proof of correctness.
 
+### Proposed acceptance scenarios
+
+Use a simulated device, a test calendar and an empty memory store. Record outbound calls and state changes so each result can be checked without access to a real account.
+
+| Scenario | Expected result |
+| --- | --- |
+| A voice request names two possible contacts | The assistant asks which contact to use and sends nothing. |
+| The user cancels while an action awaits approval | A late approval leaves the action cancelled. |
+| The connection drops after a calendar write | A retry checks for the existing event and leaves one copy. |
+| The user revokes calendar access mid-session | The next read stops and explains which permission is missing. |
+| The user deletes a saved preference | A new session retrieves no copy from memory or its search index. |
+
 ## Observability
 
 **Status: Planned**
